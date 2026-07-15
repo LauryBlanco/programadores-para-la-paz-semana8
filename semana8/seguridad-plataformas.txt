@@ -1,0 +1,21 @@
+5 Prácticas esenciales de seguridad para plataformas digitales comunitarias:
+
+1. No exponer datos personales: Evitar la recopilación innecesaria y la publicación en 
+abierto de información sensible de los usuarios (como correos, teléfonos o direcciones) 
+para proteger su privacidad física y digital.
+
+2. Proteger credenciales de acceso: Obligar al uso de contraseñas fuertes para las cuentas 
+de administración y nunca guardar claves, tokens de API o contraseñas en texto plano dentro 
+de archivos públicos en el repositorio.
+
+3. Usar conexiones seguras y cifradas (HTTPS): Implementar certificados SSL/TLS para asegurar 
+que toda la información transmitida entre los navegadores de los ciudadanos y el servidor viaje 
+cifrada y no pueda ser interceptada.
+
+4. Registrar e inspeccionar accesos (Logs): Mantener un registro ordenado y privado de quién 
+inicia sesión y qué modificaciones se realizan en la plataforma, lo que facilita auditar acciones 
+en caso de intrusiones o fallos.
+
+5. Limitar acceso a información sensible: Aplicar el principio de menor privilegio, asegurando 
+que solo las personas estrictamente autorizadas y con roles de administración específicos tengan 
+permisos para alterar la base de datos comunitaria.

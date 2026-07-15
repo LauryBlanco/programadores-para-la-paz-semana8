@@ -1,0 +1,20 @@
+Análisis de comandos básicos de información en Linux:
+
+1. ¿Qué información muestra el comando 'uname -a'?
+Muestra la información detallada del núcleo (kernel) del sistema operativo Linux que se 
+está ejecutando. Esto incluye el nombre del sistema operativo, el nombre de host del nodo 
+de red, la versión y fecha de compilación del kernel, la arquitectura del procesador 
+(por ejemplo, x86_64 o arm64) y la plataforma de hardware.
+
+2. ¿Qué información muestra el comando 'whoami'?
+Muestra el nombre exacto del usuario actual que ha iniciado sesión en la terminal y que está 
+ejecutando los procesos. 
+
+¿Por qué es útil conocer esta información al administrar un servidor?
+Conocer estos datos es fundamental por razones de seguridad, compatibilidad y depuración de 
+errores. Al administrar un servidor, la salida de 'uname -a' nos permite saber si el sistema 
+operativo requiere actualizaciones de seguridad críticas para el kernel o si un software 
+específico es compatible con la arquitectura de hardware del servidor. Por otro lado, la salida 
+de 'whoami' nos previene de cometer fallos catastróficos, ya que nos confirma si tenemos 
+privilegios de superusuario (root) antes de ejecutar comandos administrativos delicados que podrían 
+alterar o borrar el sistema de archivos del servidor.

@@ -1,0 +1,14 @@
+1. Proteger contraseñas:
+Usa claves robustas de al menos 12 caracteres que combinen mayúsculas, minúsculas, 
+números y símbolos. Evita usar datos personales o repetir la misma contraseña en 
+diferentes cuentas, y almacénalas de forma segura utilizando un gestor de contraseñas.
+
+2. No compartir credenciales:
+Las contraseñas, tokens y accesos son personales e intransferibles. Compartirlos por 
+chats o correos facilita que sean interceptados y rompe la trazabilidad del sistema. 
+Si otro desarrollador necesita acceso, se le debe crear un usuario propio.
+
+3. Mantener software actualizado:
+Actualiza periódicamente el sistema operativo (Linux) y las dependencias del proyecto 
+(como Express). Esto corrige de forma automática fallos y vulnerabilidades de seguridad 
+que los atacantes podrían usar para tomar el control de la plataforma.

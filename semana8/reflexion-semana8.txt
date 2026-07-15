@@ -1,0 +1,13 @@
+Reflexión.
+La seguridad digital es un pilar irrenunciable para garantizar la viabilidad y protección 
+de los procesos participativos modernos. Cuando una comunidad decide organizarse y usar 
+herramientas digitales propias, deposita su confianza y su privacidad en dicha plataforma.
+Si la infraestructura tecnológica es vulnerable, personas malintencionadas podrían sabotear 
+los reportes o suplantar la identidad de los vecinos. Esto no solo vulnera la integridad de 
+los datos, sino que rompe inmediatamente el tejido de confianza construido con el colectivo 
+local. Además, la filtración de datos sensibles de líderes comunitarios o ciudadanos activos 
+puede poner en riesgo su integridad física real. Por lo tanto, la seguridad no debe verse como 
+un añadido puramente técnico, sino como una responsabilidad ética y de cuidado humano. Entender 
+cómo opera la terminal Linux y aplicar prácticas seguras en los servidores previene ataques 
+cibernéticos y caídas de servicio. De esta manera, aseguramos que la tecnología siga siendo un 
+espacio de diálogo democrático, seguro, transparente y libre de amenazas.
